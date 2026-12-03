@@ -1,52 +1,94 @@
-# Waveshare ESP32-S3-ePaper-1.69-ER2
+<div align="center">
+  <h1>ESP32-S3-ePaper-1.69-ER2</h1>
+  <p><strong>ESP32-S3 development board with a 1.69-inch 400 × 400 six-color e-paper display</strong></p>
+  <p><strong>English</strong> | <a href="README_ZH.md">简体中文</a></p>
+  <p>
+    <a href="https://github.com/waveshareteam/ESP32-S3-ePaper-1.69-ER2/actions/workflows/build.yml"><img alt="Build" src="https://github.com/waveshareteam/ESP32-S3-ePaper-1.69-ER2/actions/workflows/build.yml/badge.svg"></a>
+    <a href="https://github.com/waveshareteam/ESP32-S3-ePaper-1.69-ER2/releases/latest"><img alt="Latest Release" src="https://img.shields.io/github/v/release/waveshareteam/ESP32-S3-ePaper-1.69-ER2"></a>
+    <a href="LICENSE"><img alt="License" src="https://img.shields.io/github/license/waveshareteam/ESP32-S3-ePaper-1.69-ER2"></a>
+  </p>
+  <p>
+    <a href="https://www.waveshare.com/ESP32-S3-ePaper-1.69-ER2.htm">🛒 Product</a> &middot;
+    <a href="https://github.com/waveshareteam/ESP32-S3-ePaper-1.69-ER2/releases/latest">📦 Firmware</a> &middot;
+    <a href="examples/esp-idf/">🧩 ESP-IDF</a> &middot;
+    <a href="examples/arduino/examples/">🔧 Arduino</a> &middot;
+    <a href="https://docs.waveshare.com/ESP32-S3-ePaper-1.69-ER2/">📖 Documentation</a>
+  </p>
+  <p><img src="docs/images/ESP32-S3-ePaper-1.69-ER2-1.webp" alt="ESP32-S3-ePaper-1.69-ER2 development board" width="500"></p>
+</div>
 
-[中文](README_ZH.md)
+---
 
-The ESP32-S3-ePaper-1.69-ER2 pairs an ESP32-S3 with a 1.69-inch, 400 × 400 six-color e-paper display. It has 32 MB Flash, 8 MB PSRAM, 2.4 GHz Wi-Fi, and Bluetooth 5 (LE). Onboard peripherals include a QMI8658 six-axis motion sensor, a PCF85063 RTC, a microphone and speaker, a Micro SD card slot, and an AXP2101 with a 3.7 V lithium battery charging interface.
+## ✨ Overview
 
-- [Purchase link](https://www.waveshare.com/ESP32-S3-ePaper-1.69-ER2.htm)
-- [Product documentation](https://docs.waveshare.com/ESP32-S3-ePaper-1.69-ER2)
+This repository provides peripheral examples, a XiaoZhi voice application, and hardware resources for the ESP32-S3-ePaper-1.69-ER2.
 
-<img src="assets/ESP32-S3-ePaper-1.69-ER2-1.webp" alt="Waveshare ESP32-S3-ePaper-1.69-ER2" width="500">
+| Feature | Device / interface |
+| --- | --- |
+| MCU | ESP32-S3 with 2.4 GHz Wi-Fi and Bluetooth 5 LE |
+| Memory | 32 MB Flash, 8 MB PSRAM |
+| Display | 1.69-inch 400 × 400 SPI six-color e-paper display |
+| Sensors | QMI8658 six-axis motion sensor and PCF85063 RTC |
+| Audio | ES8311, ES7210, onboard microphone and speaker |
+| Other interfaces | USB Type-C, Micro SD, AXP2101 and 3.7 V battery connector |
 
-## Repository Structure
+## 📦 Quick Start
 
-This repository provides sample programs, factory firmware, and hardware design files for the ESP32-S3-ePaper-1.69-ER2.
+If a ready-to-flash example package is listed in the
+[latest release](https://github.com/waveshareteam/ESP32-S3-ePaper-1.69-ER2/releases/latest), follow these steps.
 
-```text
-.
-|-- Example/
-|   |-- Arduino_3.2.0/    # Arduino examples and libraries
-|   |-- ESP-IDF_6.0.2/    # ESP-IDF peripheral and e-paper examples
-|   `-- xiaozhi/          # XiaoZhi AI voice example and SD card resources
-|-- Firmware/             # Pre-built factory firmware (.bin)
-|-- Hardware/             # Hardware Schematic and Structural Drawings
-|-- README.md             # English documentation
-`-- README_ZH.md          # Chinese documentation
-```
+1. Download the `*-combined.zip` package for the example and framework version you need.
+2. Extract the archive and install esptool with `python -m pip install esptool`.
+3. Connect the board over USB.
+4. Run `flash_combined.bat COMx` on Windows or `./flash_combined.sh /dev/ttyACM0` on Linux.
+5. Reset the board if it does not restart automatically.
 
-## Onboard Resources
+See the [firmware directory](firmware/) for the supplied XiaoZhi AI image.
 
-- ESP32-S3 dual-core Xtensa LX7 processor, up to 240 MHz, with 32 MB Flash and 8 MB PSRAM
-- 2.4 GHz Wi-Fi and Bluetooth 5 (LE)
-- 1.69-inch 400 × 400 SPI e-paper display with black, white, yellow, red, blue, and green
-- ES8311 audio codec and ES7210 audio ADC, with a microphone and speaker
-- QMI8658 six-axis accelerometer and gyroscope
-- PCF85063 real-time clock (RTC)
-- Micro SD (TF) card slot
-- AXP2101 power management and a 3.7 V lithium battery charging interface with an MX1.25 connector
-- USB Type-C port and BOOT, KEY, and PWR buttons
+## 🧪 Examples
 
-## Examples
+### ESP-IDF
 
-The Arduino examples cover the RTC, motion sensor, audio, e-paper display, and SD photo playback. The ESP-IDF 6.0.2 examples cover AXP2101 battery readings, RTC, motion sensor, SD card access, audio, and e-paper refresh.
+| Example | Main feature |
+| --- | --- |
+| [01_axp2101_getVoltage](examples/esp-idf/01_axp2101_getVoltage/) | Read battery and input power information from the AXP2101 PMIC. |
+| [02_I2C_PCF85063](examples/esp-idf/02_I2C_PCF85063/) | Read the onboard PCF85063 real-time clock. |
+| [03_qmi8658_example](examples/esp-idf/03_qmi8658_example/) | Read the onboard QMI8658 accelerometer and gyroscope. |
+| [04_SD_Card](examples/esp-idf/04_SD_Card/) | Mount a Micro SD card and read back the example's test data. |
+| [05_Audio_Test](examples/esp-idf/05_Audio_Test/) | Play the built-in music and record from the onboard microphone. |
+| [06_E-Paper_Test](examples/esp-idf/06_E-Paper_Test/) | Refresh the onboard six-color e-paper display with an image, text and graphics. |
 
-The [`Example/XiaoZhi`](Example/xiaozhi) directory contains the xiaozhi AI voice application and its SD card resources.
+### Arduino
 
-## Getting started
+| Example | Main feature |
+| --- | --- |
+| [01_I2C_PCF85063](examples/arduino/examples/01_I2C_PCF85063/) | Read the onboard PCF85063 real-time clock. |
+| [02_qmi8658_example](examples/arduino/examples/02_qmi8658_example/) | Read the onboard QMI8658 accelerometer and gyroscope. |
+| [03_Audio_Test](examples/arduino/examples/03_Audio_Test/) | Play the built-in music and record from the onboard microphone. |
+| [04_ePaper_Test](examples/arduino/examples/04_ePaper_Test/) | Refresh the onboard six-color e-paper display with an image, text and graphics. |
+| [05_SD_Test](examples/arduino/examples/05_SD_Test/) | Browse BMP images from the Micro SD card on the e-paper display. |
 
-Use Arduino ESP32 core 3.2.0 for the Arduino examples, or ESP-IDF 6.0.2 for the numbered IDF examples. Prebuilt firmware is available in [Firmware](Firmware). See the [product documentation](https://docs.waveshare.com/ESP32-S3-ePaper-1.69-ER2/) for setup and flashing instructions.
+The [XiaoZhi AI voice example](examples/xiaozhi/) includes its Micro SD assets.
 
-## Issues and support
+## 🛠️ Development Environment
 
-Open an [issue](https://github.com/waveshareteam/ESP32-S3-ePaper-1.69-ER2/issues) with details, or contact Waveshare support with your order number.
+| Framework | Version | Examples |
+| --- | --- | ---: |
+| ESP-IDF | `v6.0.2` | 6 |
+| Arduino-ESP32 | `3.2.0` | 5 |
+
+## 📚 Resources
+
+- [Schematic](hardware/schematic/)
+- [Mechanical drawings and 3D model](hardware/mechanical/)
+- [Product page](https://www.waveshare.com/ESP32-S3-ePaper-1.69-ER2.htm)
+- [Wiki](https://docs.waveshare.com/ESP32-S3-ePaper-1.69-ER2/)
+
+## 🤝 Support
+
+- Example or repository problem: [open an issue](https://github.com/waveshareteam/ESP32-S3-ePaper-1.69-ER2/issues/new/choose).
+- Product usage, hardware or order questions: [Waveshare support](https://service.waveshare.com/).
+
+## 📄 License
+
+Apache License 2.0. See [LICENSE](LICENSE).
