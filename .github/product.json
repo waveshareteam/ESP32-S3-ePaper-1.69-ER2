@@ -1,0 +1,34 @@
+{
+  "$schema": "https://raw.githubusercontent.com/waveshareteam/esp32-repo-template/v1/schema/product.schema.json",
+  "product": "ESP32-S3-ePaper-1.69-ER2",
+  "product_url": "https://www.waveshare.com/ESP32-S3-ePaper-1.69-ER2.htm",
+  "tier": 0,
+  "target": "esp32s3",
+  "esp_idf": {
+    "versions": [
+      "v6.0.2"
+    ]
+  },
+  "arduino": {
+    "core": "3.2.0",
+    "fqbn": "esp32:esp32:esp32s3:FlashSize=32M,PSRAM=opi,PartitionScheme=huge_app,CDCOnBoot=cdc"
+  },
+  "overrides": {
+    "markdown_audit": {
+      "classification_rules": [
+        {
+          "category": "embedded_upstream",
+          "patterns": [
+            "examples/xiaozhi/01_Example/xiaozhi-esp32/**"
+          ]
+        },
+        {
+          "category": "embedded_upstream",
+          "patterns": [
+            "examples/esp-idf/05_Audio_Test/components/codec_board/**"
+          ]
+        }
+      ]
+    }
+  }
+}
