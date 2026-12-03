@@ -80,6 +80,7 @@ The [XiaoZhi AI voice example](examples/xiaozhi/) includes its Micro SD assets.
 ## 📚 Resources
 
 - [Schematic](hardware/schematic/)
+- [1.69-inch e-Paper (E) datasheet](hardware/datasheet/1.69inch-e-Paper-E-Datasheet.pdf)
 - [Mechanical drawings and 3D model](hardware/mechanical/)
 - [Product page](https://www.waveshare.com/ESP32-S3-ePaper-1.69-ER2.htm)
 - [Wiki](https://docs.waveshare.com/ESP32-S3-ePaper-1.69-ER2/)

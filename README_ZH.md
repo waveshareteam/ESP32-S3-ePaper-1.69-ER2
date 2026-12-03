@@ -79,6 +79,7 @@
 ## 📚 资料
 
 - [原理图](hardware/schematic/)
+- [1.69 英寸 e-Paper (E) 数据手册](hardware/datasheet/1.69inch-e-Paper-E-Datasheet.pdf)
 - [机械资料（尺寸图和 3D 模型）](hardware/mechanical/)
 - [产品页](https://www.waveshare.com/ESP32-S3-ePaper-1.69-ER2.htm)
 - [Wiki](https://docs.waveshare.net/ESP32-S3-ePaper-1.69-ER2/)
