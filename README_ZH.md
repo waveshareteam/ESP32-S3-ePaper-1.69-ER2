@@ -24,6 +24,18 @@ ESP32-S3-ePaper-1.69-ER2 搭载 ESP32-S3 和 1.69 英寸 400 × 400 六色墨水
 |-- README.md             # 英文说明
 `-- README_ZH.md          # 中文说明
 
+## 板载资源
+
+- ESP32-S3 双核 Xtensa LX7 处理器，最高 240 MHz，集成 32 MB Flash 和 8 MB PSRAM
+- 2.4 GHz Wi-Fi 和蓝牙 5（LE）
+- 1.69 英寸 400 × 400 SPI 电子墨水屏，支持黑、白、黄、红、蓝、绿六色
+- ES8311 音频编解码芯片和 ES7210 音频 ADC，配有麦克风和扬声器
+- QMI8658 六轴加速度计和陀螺仪
+- PCF85063 实时时钟（RTC）
+- Micro SD（TF）卡槽
+- AXP2101 电源管理芯片和 MX1.25 3.7 V 锂电池充放电接口
+- USB Type-C 接口及 BOOT、KEY、PWR 按键
+
 ## 示例程序
 
 Arduino 例程包含 RTC、六轴传感器、音频、墨水屏和 SD 卡图片显示。ESP-IDF 6.0.2 例程包含 AXP2101 电池读取、RTC、六轴传感器、SD 卡读写、音频和墨水屏刷新。

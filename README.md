@@ -25,6 +25,18 @@ This repository provides sample programs, factory firmware, and hardware design 
 `-- README_ZH.md          # Chinese documentation
 ```
 
+## Onboard Resources
+
+- ESP32-S3 dual-core Xtensa LX7 processor, up to 240 MHz, with 32 MB Flash and 8 MB PSRAM
+- 2.4 GHz Wi-Fi and Bluetooth 5 (LE)
+- 1.69-inch 400 × 400 SPI e-paper display with black, white, yellow, red, blue, and green
+- ES8311 audio codec and ES7210 audio ADC, with a microphone and speaker
+- QMI8658 six-axis accelerometer and gyroscope
+- PCF85063 real-time clock (RTC)
+- Micro SD (TF) card slot
+- AXP2101 power management and a 3.7 V lithium battery charging interface with an MX1.25 connector
+- USB Type-C port and BOOT, KEY, and PWR buttons
+
 ## Examples
 
 The Arduino examples cover the RTC, motion sensor, audio, e-paper display, and SD photo playback. The ESP-IDF 6.0.2 examples cover AXP2101 battery readings, RTC, motion sensor, SD card access, audio, and e-paper refresh.
