@@ -43,7 +43,7 @@ If a ready-to-flash example package is listed in the
 4. Run `flash_combined.bat COMx` on Windows or `./flash_combined.sh /dev/ttyACM0` on Linux.
 5. Reset the board if it does not restart automatically.
 
-See the [firmware directory](firmware/) for the supplied XiaoZhi AI image.
+Factory firmware (restores the out-of-box XiaoZhi demo): download the file whose name contains `FactoryOnly` from the [firmware directory](firmware/).
 
 ## 🧪 Examples
 
