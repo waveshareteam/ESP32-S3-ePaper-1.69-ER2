@@ -42,7 +42,7 @@
 4. Windows 运行 `flash_combined.bat COMx`，Linux 运行 `./flash_combined.sh /dev/ttyACM0`。
 5. 如果开发板未自动重启，请手动复位。
 
-小智 AI 固件见[固件目录](firmware/README_ZH.md)。
+出厂固件（恢复开箱小智语音功能）：从[固件目录](firmware/README_ZH.md)下载文件名带 `FactoryOnly` 的 BIN。
 
 ## 🧪 示例
 
