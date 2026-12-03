@@ -27,7 +27,22 @@
           "patterns": [
             "examples/esp-idf/05_Audio_Test/components/codec_board/**"
           ]
+        },
+        {
+          "category": "third_party",
+          "patterns": [
+            "examples/esp-idf/02_I2C_PCF85063/components/SensorLib/**"
+          ]
         }
+      ],
+      "relative_link_ignore_patterns": [
+        "examples/esp-idf/02_I2C_PCF85063/components/SensorLib/extras/images/SensroLib.jpg",
+        "examples/xiaozhi/01_Example/xiaozhi-esp32/components/SensorLib/extras/images/SensroLib.jpg",
+        "examples/xiaozhi/01_Example/xiaozhi-esp32/docs/V1/electron-bot.png",
+        "examples/xiaozhi/01_Example/xiaozhi-esp32/docs/V1/otto-robot.png",
+        "examples/xiaozhi/01_Example/xiaozhi-esp32/main/boards/electron-bot/www.electronBot.tech",
+        "examples/xiaozhi/01_Example/xiaozhi-esp32/main/boards/minsi-k08-dual/minsi-k08.jpg",
+        "examples/xiaozhi/01_Example/xiaozhi-esp32/main/boards/otto-robot/www.ottodiy.tech"
       ]
     }
   }

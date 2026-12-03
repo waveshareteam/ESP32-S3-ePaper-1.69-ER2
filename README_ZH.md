@@ -34,7 +34,7 @@
 
 ## 📦 快速开始
 
-体验示例最快的方法是使用[最新版本](https://github.com/waveshareteam/ESP32-S3-ePaper-1.69-ER2/releases/latest)中打包好的可烧录固件。
+如果[最新版本](https://github.com/waveshareteam/ESP32-S3-ePaper-1.69-ER2/releases/latest)中提供示例固件包，可按以下步骤烧录。
 
 1. 下载所需示例和框架版本对应的 `*-combined.zip`。
 2. 解压后通过 `python -m pip install esptool` 安装 esptool。

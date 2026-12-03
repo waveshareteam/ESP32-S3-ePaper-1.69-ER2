@@ -34,8 +34,8 @@ This repository provides peripheral examples, a XiaoZhi voice application, and h
 
 ## 📦 Quick Start
 
-The fastest way to try an example is a ready-to-flash package from the
-[latest release](https://github.com/waveshareteam/ESP32-S3-ePaper-1.69-ER2/releases/latest).
+If a ready-to-flash example package is listed in the
+[latest release](https://github.com/waveshareteam/ESP32-S3-ePaper-1.69-ER2/releases/latest), follow these steps.
 
 1. Download the `*-combined.zip` package for the example and framework version you need.
 2. Extract the archive and install esptool with `python -m pip install esptool`.
